@@ -19,7 +19,7 @@ wget -O /tmp/common.run  https://ghproxy.com/https://raw.githubusercontent.com/w
 ***
 # Refers to
 
-https://github.com/wukongdaily/commonscript<br>
+https://github.com/wukongdaily/allinonescript<br>
 https://github.com/megastep/makeself
 
 
