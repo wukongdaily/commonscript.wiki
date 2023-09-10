@@ -5,6 +5,12 @@ wget -O /tmp/common.run  https://raw.githubusercontent.com/wukongdaily/commonscr
 
 ```
 
+## 国内如果访问慢 可以使用如下代码
+```
+wget -O /tmp/common.run  https://ghproxy.com/https://raw.githubusercontent.com/wukongdaily/commonscript/master/common/common.run && chmod +x /tmp/common.run  && /tmp/common.run
+
+```
+
 
 ***
 
