@@ -14,3 +14,5 @@ wget -O /tmp/common.run  https://ghproxy.com/https://raw.githubusercontent.com/w
 
 ***
 
+![](https://github.com/wukongdaily/commonscript/blob/master/common/N1.jpg?raw=true)
+
